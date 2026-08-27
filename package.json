@@ -1,0 +1,21 @@
+{
+  "name": "execicio-revisao-java",
+  "version": "1.0.0",
+  "description": "",
+  "main": "exercicio1.js",
+  "scripts": {
+    "run": "npx serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mattheus-gs/execicio-revisao-java.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mattheus-gs/execicio-revisao-java/issues"
+  },
+  "homepage": "https://github.com/Mattheus-gs/execicio-revisao-java#readme"
+}
